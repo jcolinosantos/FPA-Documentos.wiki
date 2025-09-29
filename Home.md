@@ -10,7 +10,7 @@ En las siguientes líneas encontrarás la información necesaria para consultar 
 ## Índice de Procesos
 
 -   [Auxiliares](Auxiliares.md)
--   [Inscripciones presenciales](Inscripciones presenciales.md)
+-   [Inscripciones_presenciales](Inscripciones presenciales.md)
 
 ## Índice de Aplicaciones:
 
