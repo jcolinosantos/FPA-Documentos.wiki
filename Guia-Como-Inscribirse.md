@@ -2,10 +2,15 @@
 
 PROGRAMA CULTURAL «SEMANA DE LOS PREMIOS»
 
+<<<<<<< HEAD
 # 1. Acceso al calendario de inscripciones
 
 ![1](images/Guia-Como-Inscribirse/Imagen1.tif)
 
+=======
+# Acceso al calendario de inscripciones
+![1](images/Guia-Como-Inscribirse)
+>>>>>>> 4be5cd34406d5da30ea3cceed78ec8cd9c01e528
 **Acceso a los formularios de inscripción**
 
 Aviso: la información que aparece en algunas de las imágenes se corresponde con la Semana de los Premios 2023.
