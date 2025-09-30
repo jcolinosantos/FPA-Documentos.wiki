@@ -2,7 +2,9 @@
 
 PROGRAMA CULTURAL «SEMANA DE LOS PREMIOS»
 
-# Acceso al calendario de inscripciones
+# 1. Acceso al calendario de inscripciones
+
+![1](images/Guia-Como-Inscribirse/Imagen1.tif)
 
 **Acceso a los formularios de inscripción**
 
@@ -18,7 +20,9 @@ Este año se implementará una cola de espera en las dos últimas fechas para ac
 
 Para poder conseguir tus entradas, el usuario debe **estar registrado o identificado** [en la plataforma](https://entradas.fpa.es/es/zona-personal). Puedes acceder al “Área Personal” pulsando sobre el enlace “[plataforma entradas](https://entradas.fpa.es/es/area-personal)”.
 
-# IDENTIFICACIÓN Y REGISTRO
+![2](images/Guia-Como-Inscribirse/Imagen2.png)
+
+# 2. IDENTIFICACIÓN Y REGISTRO
 
 **Paso 2.-** Esta pantalla es la que verás al hacer clic sobre “Área personal”.
 
